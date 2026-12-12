@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./main.css">
+    <title>TechNova — Zamonaviy Texnologiyalar Do'koni</title>
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Tashqi CSS fayl -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER / NAVBAR -->
+    <header class="header">
+        <div class="container navbar">
+            <a href="#" class="logo">Tech<span>Nova</span>.</a>
+            
+            <nav class="nav-links">
+                <a href="#home" class="active">Bosh sahifa</a>
+                <a href="#categories">Kategoriyalar</a>
+                <a href="#products">Mahsulotlar</a>
+                <a href="#promo">Aksiyalar</a>
+                <a href="#features">Afzalliklar</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="icon-btn" aria-label="Qidiruv">🔍</button>
+                <button class="icon-btn cart-btn" aria-label="Savatcha">
+                    🛒 <span class="badge">3</span>
+                </button>
+                <a href="#products" class="btn btn-primary btn-sm">Xarid qilish</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="tag">🔥 2026-yilning eng yangi kolleksiyasi</span>
+                <h1>Kelajak texnologiyalari endi <span class="gradient-text">qo'lingizda</span></h1>
+                <p>Eng so'nggi rusumdagi noutbuklar, flagman smartfonlar va professional audio qurilmalarni rasmiy kafolat hamda tezkor yetkazib berish bilan xarid qiling.</p>
+                <div class="hero-buttons">
+                    <a href="#products" class="btn btn-primary">Katalogni ko'rish</a>
+                    <a href="#promo" class="btn btn-outline">Chegirmalar →</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <h3>15K+</h3>
+                        <p>Mamnun mijozlar</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>500+</h3>
+                        <p>Original brendlar</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>24/7</h3>
+                        <p>Qo'llab-quvvatlash</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-card-main">
+                    <div class="floating-badge">Yangi Flagman</div>
+                    <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80" alt="MacBook Pro">
+                    <div class="hero-card-info">
+                        <div>
+                            <h4>MacBook Pro M4 Max</h4>
+                            <p>16-inch, 36GB RAM, 1TB SSD</p>
+                        </div>
+                        <span class="price">$2,499</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CATEGORIES SECTION -->
+    <section id="categories" class="section">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <h2>Ommabop kategoriyalar</h2>
+                    <p>O'zingizga kerakli yo'nalishni tanlang</p>
+                </div>
+                <a href="#products" class="view-all">Barchasini ko'rish →</a>
+            </div>
+
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="cat-icon">💻</div>
+                    <h3>Noutbuklar</h3>
+                    <p>124 ta mahsulot</p>
+                </div>
+                <div class="category-card">
+                    <div class="cat-icon">📱</div>
+                    <h3>Smartfonlar</h3>
+                    <p>98 ta mahsulot</p>
+                </div>
+                <div class="category-card">
+                    <div class="cat-icon">🎧</div>
+                    <h3>Audio & Quloqchin</h3>
+                    <p>76 ta mahsulot</p>
+                </div>
+                <div class="category-card">
+                    <div class="cat-icon">⌚</div>
+                    <h3>Aqlli soatlar</h3>
+                    <p>54 ta mahsulot</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCTS SECTION -->
+    <section id="products" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <h2>Eng ko'p sotilgan mahsulotlar</h2>
+                    <p>Mijozlarimiz tomonidan eng yuqori baholangan gadjetlar</p>
+                </div>
+            </div>
+
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <span class="discount-tag">-15%</span>
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80" alt="Sony Headphones">
+                    </div>
+                    <div class="product-body">
+                        <span class="product-cat">Audio</span>
+                        <h3>Sony WH-1000XM5 Wireless</h3>
+                        <div class="rating">⭐⭐⭐⭐⭐ <span>(128)</span></div>
+                        <div class="product-footer">
+                            <div class="price-box">
+                                <span class="old-price">$399</span>
+                                <span class="current-price">$339</span>
+                            </div>
+                            <button class="btn-cart">+ Savatchaga</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <span class="discount-tag new">Yangi</span>
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80" alt="Smart Watch">
+                    </div>
+                    <div class="product-body">
+                        <span class="product-cat">Aqlli soatlar</span>
+                        <h3>Apple Watch Ultra 3 Titanium</h3>
+                        <div class="rating">⭐⭐⭐⭐⭐ <span>(94)</span></div>
+                        <div class="product-footer">
+                            <div class="price-box">
+                                <span class="current-price">$799</span>
+                            </div>
+                            <button class="btn-cart">+ Savatchaga</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <span class="discount-tag">-10%</span>
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?auto=format&fit=crop&w=600&q=80" alt="iPhone">
+                    </div>
+                    <div class="product-body">
+                        <span class="product-cat">Smartfonlar</span>
+                        <h3>iPhone 17 Pro Max 512GB</h3>
+                        <div class="rating">⭐⭐⭐⭐⭐ <span>(210)</span></div>
+                        <div class="product-footer">
+                            <div class="price-box">
+                                <span class="old-price">$1,399</span>
+                                <span class="current-price">$1,259</span>
+                            </div>
+                            <button class="btn-cart">+ Savatchaga</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=600&q=80" alt="Mechanical Keyboard">
+                    </div>
+                    <div class="product-body">
+                        <span class="product-cat">Aksessuarlar</span>
+                        <h3>Keychron Q3 Pro RGB Mechanical</h3>
+                        <div class="rating">⭐⭐⭐⭐⭐ <span>(67)</span></div>
+                        <div class="product-footer">
+                            <div class="price-box">
+                                <span class="current-price">$199</span>
+                            </div>
+                            <button class="btn-cart">+ Savatchaga</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card">
+                    <span class="discount-tag">-20%</span>
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=600&q=80" alt="Camera">
+                    </div>
+                    <div class="product-body">
+                        <span class="product-cat">Kameralar</span>
+                        <h3>Fujifilm X100VI Digital Camera</h3>
+                        <div class="rating">⭐⭐⭐⭐⭐ <span>(83)</span></div>
+                        <div class="product-footer">
+                            <div class="price-box">
+                                <span class="old-price">$1,599</span>
+                                <span class="current-price">$1,279</span>
+                            </div>
+                            <button class="btn-cart">+ Savatchaga</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=600&q=80" alt="iPad Pro">
+                    </div>
+                    <div class="product-body">
+                        <span class="product-cat">Planshetlar</span>
+                        <h3>iPad Pro 13-inch M4 OLED</h3>
+                        <div class="rating">⭐⭐⭐⭐⭐ <span>(115)</span></div>
+                        <div class="product-footer">
+                            <div class="price-box">
+                                <span class="current-price">$1,199</span>
+                            </div>
+                            <button class="btn-cart">+ Savatchaga</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROMO BANNER -->
+    <section id="promo" class="section">
+        <div class="container">
+            <div class="promo-banner">
+                <div class="promo-text">
+                    <span class="promo-label">Cheklangan taklif</span>
+                    <h2>Barcha o'yin noutbuklariga 25% gacha chegirma!</h2>
+                    <p>Faqat shu hafta oxirigacha istalgan o'yin noutbukini xarid qiling va sovg'a sifatida o'yin sichqonchasini qo'lga kiriting.</p>
+                    <a href="#products" class="btn btn-white">Hoziroq foydalanish</a>
+                </div>
+                <div class="promo-image">
+                    <img src="https://images.unsplash.com/photo-1603302576837-37561b2e2302?auto=format&fit=crop&w=700&q=80" alt="Gaming Laptop">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section id="features" class="section bg-light">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-box">
+                    <div class="feature-icon">🚚</div>
+                    <h3>Bepul yetkazib berish</h3>
+                    <p>O'zbekiston bo'ylab barcha buyurtmalar 24 soat ichida bepul yetkaziladi.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">🛡️</div>
+                    <h3>1 yillik rasmiy kafolat</h3>
+                    <p>Barcha mahsulotlarimiz sertifikatlangan va rasmiy servis kafolatiga ega.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">💳</div>
+                    <h3>Bo'lib to'lash imkoniyati</h3>
+                    <p>Boshlang'ich to'lovsiz 12 oygacha muddatli to'lov asosida xarid qiling.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo footer-logo">Tech<span>Nova</span>.</a>
+                <p>Zamonaviy texnologiyalar va ishonchli gadjetlar olami. Sifat va qulaylik bir joyda.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Kompaniya</h4>
+                <ul>
+                    <li><a href="#">Biz haqimizda</a></li>
+                    <li><a href="#">Do'konlarimiz</a></li>
+                    <li><a href="#">Vakansiyalar</a></li>
+                    <li><a href="#">Bog'lanish</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Mijozlarga</h4>
+                <ul>
+                    <li><a href="#">Yetkazib berish</a></li>
+                    <li><a href="#">Muddatli to'lov</a></li>
+                    <li><a href="#">Kafolat shartlari</a></li>
+                    <li><a href="#">Ko'p beriladigan savollar</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-newsletter">
+                <h4>Yangiliklarga obuna bo'ling</h4>
+                <p>Chegirmalar va yangi mahsulotlar haqida birinchi bo'lib biling.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Email manzilingiz..." required>
+                    <button type="submit" class="btn btn-primary">Yuborish</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <p>&copy; 2026 TechNova. Barcha huquqlar himoyalangan.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
