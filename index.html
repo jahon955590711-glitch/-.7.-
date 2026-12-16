@@ -4,240 +4,289 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./main.css">
-    <title>TechNova — Zamonaviy Texnologiyalar Do'koni</title>
-    <!-- Google Fonts: Plus Jakarta Sans -->
+    <title>FurniLux — Zamonaviy Mebel va 3D Interyer Shourum</title>
+    <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <!-- Tashqi CSS fayl -->
-    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
 
-    <!-- HEADER / NAVBAR -->
-    <header class="header">
-        <div class="container navbar">
-            <a href="#" class="logo">Tech<span>Nova</span>.</a>
-            
-            <nav class="nav-links">
-                <a href="#home" class="active">Bosh sahifa</a>
-                <a href="#categories">Kategoriyalar</a>
-                <a href="#products">Mahsulotlar</a>
-                <a href="#promo">Aksiyalar</a>
-                <a href="#features">Afzalliklar</a>
+    <!-- YUQORI NAVIGATSIYA PANELI -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-wrapper">
+            <a href="#home" class="brand-logo">
+                <span class="logo-icon">◈</span>
+                <span class="logo-text">Furni<strong>Lux</strong></span>
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#home" class="nav-link active">Bosh sahifa</a></li>
+                    <li class="nav-item"><a href="#collections" class="nav-link">Kolleksiyalar</a></li>
+                    <li class="nav-item"><a href="#catalog" class="nav-link">Katalog</a></li>
+                    <li class="nav-item"><a href="#showroom" class="nav-link">3D Shourum</a></li>
+                    <li class="nav-item"><a href="#reviews" class="nav-link">Fikrlar</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Aloqa</a></li>
+                </ul>
             </nav>
 
             <div class="nav-actions">
-                <button class="icon-btn" aria-label="Qidiruv">🔍</button>
-                <button class="icon-btn cart-btn" aria-label="Savatcha">
-                    🛒 <span class="badge">3</span>
-                </button>
-                <a href="#products" class="btn btn-primary btn-sm">Xarid qilish</a>
+                <div class="search-box">
+                    <input type="text" placeholder="Mebel qidirish..." id="searchInput">
+                    <button class="search-btn" aria-label="Qidirish">🔍</button>
+                </div>
+                <a href="#catalog" class="icon-btn" aria-label="Sevimlilar">♡ <span class="badge">3</span></a>
+                <a href="#contact" class="icon-btn" aria-label="Savatcha">🛒 <span class="badge">2</span></a>
+                <a href="#contact" class="btn btn-primary btn-sm">Buyurtma</a>
             </div>
         </div>
     </header>
 
-    <!-- HERO SECTION -->
-    <section id="home" class="hero">
-        <div class="container hero-grid">
+    <!-- FULL EKRAN BOSH SAHIFA (100VH + SO'ZLAR USTIDA QOR) -->
+    <section class="hero-fullscreen snow-hero-zone" id="home">
+        <div class="hero-bg-overlay"></div>
+
+        <div class="snow-over-words" aria-hidden="true">
+            <span class="flake f1">❄</span>
+            <span class="flake f2">•</span>
+            <span class="flake f3">❄</span>
+            <span class="flake f4">•</span>
+            <span class="flake f5">❄</span>
+            <span class="flake f6">•</span>
+            <span class="flake f7">❄</span>
+            <span class="flake f8">•</span>
+            <span class="flake f9">❄</span>
+            <span class="flake f10">•</span>
+        </div>
+
+        <div class="container hero-container">
             <div class="hero-content">
-                <span class="tag">🔥 2026-yilning eng yangi kolleksiyasi</span>
-                <h1>Kelajak texnologiyalari endi <span class="gradient-text">qo'lingizda</span></h1>
-                <p>Eng so'nggi rusumdagi noutbuklar, flagman smartfonlar va professional audio qurilmalarni rasmiy kafolat hamda tezkor yetkazib berish bilan xarid qiling.</p>
+                <span class="hero-tag snow-word">Yangi Kolleksiya</span>
+                <h1 class="hero-title">
+                    <span class="snow-word">Uyingizga</span>
+                    <span class="highlight snow-word">Nafislik</span>
+                    <span class="snow-word">va</span>
+                    <span class="snow-word">Qulaylik</span>
+                    <span class="snow-word">Olib</span>
+                    <span class="snow-word">Kiring</span>
+                </h1>
+                <p class="hero-subtitle">
+                    <span class="snow-word">Tabiiy</span>
+                    <span class="snow-word">yog‘och</span>
+                    <span class="snow-word">va</span>
+                    <span class="snow-word">zamonaviy</span>
+                    <span class="snow-word">minimalizm</span>
+                    <span class="snow-word">uyg‘unligida</span>
+                    <span class="snow-word">yaratilgan</span>
+                    <span class="snow-word">premium</span>
+                    <span class="snow-word">mebellar.</span>
+                    <span class="snow-word">Har</span>
+                    <span class="snow-word">bir</span>
+                    <span class="snow-word">detal</span>
+                    <span class="snow-word">sizning</span>
+                    <span class="snow-word">didingiz</span>
+                    <span class="snow-word">va</span>
+                    <span class="snow-word">qulayligingiz</span>
+                    <span class="snow-word">uchun</span>
+                    <span class="snow-word">maxsus</span>
+                    <span class="snow-word">ishlab</span>
+                    <span class="snow-word">chiqilgan.</span>
+                </p>
                 <div class="hero-buttons">
-                    <a href="#products" class="btn btn-primary">Katalogni ko'rish</a>
-                    <a href="#promo" class="btn btn-outline">Chegirmalar →</a>
+                    <a href="#catalog" class="btn btn-primary btn-lg snow-word">Katalogni ko‘rish</a>
+                    <a href="#showroom" class="btn btn-outline btn-lg snow-word">3D Shourum</a>
                 </div>
+
                 <div class="hero-stats">
-                    <div class="stat-item">
-                        <h3>15K+</h3>
-                        <p>Mamnun mijozlar</p>
+                    <div class="stat-box">
+                        <h3 class="snow-word">12K+</h3>
+                        <p class="snow-word">Mamnun mijozlar</p>
                     </div>
-                    <div class="stat-item">
-                        <h3>500+</h3>
-                        <p>Original brendlar</p>
+                    <div class="stat-divider"></div>
+                    <div class="stat-box">
+                        <h3 class="snow-word">450+</h3>
+                        <p class="snow-word">Eksklyuziv modellar</p>
                     </div>
-                    <div class="stat-item">
-                        <h3>24/7</h3>
-                        <p>Qo'llab-quvvatlash</p>
+                    <div class="stat-divider"></div>
+                    <div class="stat-box">
+                        <h3 class="snow-word">5 Yil</h3>
+                        <p class="snow-word">Rasmiy kafolat</p>
                     </div>
                 </div>
             </div>
 
             <div class="hero-visual">
-                <div class="hero-card-main">
-                    <div class="floating-badge">Yangi Flagman</div>
-                    <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80" alt="MacBook Pro">
-                    <div class="hero-card-info">
-                        <div>
-                            <h4>MacBook Pro M4 Max</h4>
-                            <p>16-inch, 36GB RAM, 1TB SSD</p>
-                        </div>
-                        <span class="price">$2,499</span>
+                <div class="hero-card-floating card-top">
+                    <span class="status-dot"></span>
+                    <div>
+                        <strong class="snow-word">Nordic Velvet Kreslo</strong>
+                        <p class="snow-word">3 450 000 so‘m</p>
+                    </div>
+                </div>
+                <div class="hero-image-frame">
+                    <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1000&q=80" alt="Zamonaviy divan">
+                </div>
+                <div class="hero-card-floating card-bottom">
+                    <div class="discount-badge snow-word">-25%</div>
+                    <div>
+                        <strong class="snow-word">Mavsumiy Chegirma</strong>
+                        <p class="snow-word">Bepul yetkazib berish</p>
                     </div>
                 </div>
             </div>
         </div>
+
+        <a href="#collections" class="scroll-down-indicator snow-word">
+            <span>Pastga suring</span>
+            <div class="mouse-icon"><div class="wheel"></div></div>
+        </a>
     </section>
 
-    <!-- CATEGORIES SECTION -->
-    <section id="categories" class="section">
+    <!-- KOLLEKSIYALAR -->
+    <section class="collections-section section-padding" id="collections">
         <div class="container">
             <div class="section-header">
                 <div>
-                    <h2>Ommabop kategoriyalar</h2>
-                    <p>O'zingizga kerakli yo'nalishni tanlang</p>
+                    <span class="section-subtitle">Xonalar bo‘yicha tanlov</span>
+                    <h2 class="section-title">Mashhur Kolleksiyalar</h2>
                 </div>
-                <a href="#products" class="view-all">Barchasini ko'rish →</a>
+                <a href="#catalog" class="link-arrow">Barchasini ko‘rish →</a>
             </div>
 
-            <div class="categories-grid">
-                <div class="category-card">
-                    <div class="cat-icon">💻</div>
-                    <h3>Noutbuklar</h3>
-                    <p>124 ta mahsulot</p>
-                </div>
-                <div class="category-card">
-                    <div class="cat-icon">📱</div>
-                    <h3>Smartfonlar</h3>
-                    <p>98 ta mahsulot</p>
-                </div>
-                <div class="category-card">
-                    <div class="cat-icon">🎧</div>
-                    <h3>Audio & Quloqchin</h3>
-                    <p>76 ta mahsulot</p>
-                </div>
-                <div class="category-card">
-                    <div class="cat-icon">⌚</div>
-                    <h3>Aqlli soatlar</h3>
-                    <p>54 ta mahsulot</p>
-                </div>
+            <div class="collections-grid">
+                <article class="collection-card large">
+                    <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=80" alt="Mehmonxona">
+                    <div class="collection-overlay">
+                        <span class="item-count">124 ta mahsulot</span>
+                        <h3>Mehmonxona To‘plamlari</h3>
+                        <a href="#catalog" class="btn btn-white btn-sm">Ko‘rish</a>
+                    </div>
+                </article>
+
+                <article class="collection-card">
+                    <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=600&q=80" alt="Yotoqxona">
+                    <div class="collection-overlay">
+                        <span class="item-count">86 ta mahsulot</span>
+                        <h3>Yotoqxona Mebellari</h3>
+                        <a href="#catalog" class="btn btn-white btn-sm">Ko‘rish</a>
+                    </div>
+                </article>
+
+                <article class="collection-card">
+                    <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=600&q=80" alt="Ofis">
+                    <div class="collection-overlay">
+                        <span class="item-count">64 ta mahsulot</span>
+                        <h3>Ofis va Ish Joyi</h3>
+                        <a href="#catalog" class="btn btn-white btn-sm">Ko‘rish</a>
+                    </div>
+                </article>
             </div>
         </div>
     </section>
 
-    <!-- PRODUCTS SECTION -->
-    <section id="products" class="section bg-light">
+    <!-- MAHSULOTLAR KATALOGI -->
+    <section class="catalog-section section-padding" id="catalog">
         <div class="container">
-            <div class="section-header">
+            <div class="catalog-top">
                 <div>
-                    <h2>Eng ko'p sotilgan mahsulotlar</h2>
-                    <p>Mijozlarimiz tomonidan eng yuqori baholangan gadjetlar</p>
+                    <span class="section-subtitle">Eng sara tanlovlar</span>
+                    <h2 class="section-title">Mahsulotlar Katalogi</h2>
+                </div>
+                <div class="filter-tabs">
+                    <button class="filter-btn active">Barchasi</button>
+                    <button class="filter-btn">Divanlar</button>
+                    <button class="filter-btn">Kreslolar</button>
+                    <button class="filter-btn">Stollar</button>
+                    <button class="filter-btn">Yoritgichlar</button>
                 </div>
             </div>
 
             <div class="products-grid">
-                <!-- Product 1 -->
                 <div class="product-card">
-                    <span class="discount-tag">-15%</span>
-                    <div class="product-img">
-                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80" alt="Sony Headphones">
+                    <div class="product-badge new">Yangi</div>
+                    <div class="product-thumb">
+                        <img src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?auto=format&fit=crop&w=600&q=80" alt="Kreslo">
+                        <div class="product-actions">
+                            <button class="action-circle" title="Sevimlilarga">♡</button>
+                            <button class="action-circle" title="Tez ko‘rish">👁</button>
+                        </div>
                     </div>
-                    <div class="product-body">
-                        <span class="product-cat">Audio</span>
-                        <h3>Sony WH-1000XM5 Wireless</h3>
-                        <div class="rating">⭐⭐⭐⭐⭐ <span>(128)</span></div>
-                        <div class="product-footer">
+                    <div class="product-info">
+                        <span class="product-cat">Kreslolar</span>
+                        <h3 class="product-name">Minimalist O‘rmon Kreslosi</h3>
+                        <div class="product-rating">★★★★★ <span>(48)</span></div>
+                        <div class="product-bottom">
                             <div class="price-box">
-                                <span class="old-price">$399</span>
-                                <span class="current-price">$339</span>
+                                <span class="current-price">2 150 000 so‘m</span>
                             </div>
-                            <button class="btn-cart">+ Savatchaga</button>
+                            <a href="#contact" class="add-cart-btn">+ Savatga</a>
                         </div>
                     </div>
                 </div>
 
-                <!-- Product 2 -->
                 <div class="product-card">
-                    <span class="discount-tag new">Yangi</span>
-                    <div class="product-img">
-                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80" alt="Smart Watch">
+                    <div class="product-badge sale">-20%</div>
+                    <div class="product-thumb">
+                        <img src="https://images.unsplash.com/photo-1592078615290-033ee584e267?auto=format&fit=crop&w=600&q=80" alt="Stul">
+                        <div class="product-actions">
+                            <button class="action-circle">♡</button>
+                            <button class="action-circle">👁</button>
+                        </div>
                     </div>
-                    <div class="product-body">
-                        <span class="product-cat">Aqlli soatlar</span>
-                        <h3>Apple Watch Ultra 3 Titanium</h3>
-                        <div class="rating">⭐⭐⭐⭐⭐ <span>(94)</span></div>
-                        <div class="product-footer">
+                    <div class="product-info">
+                        <span class="product-cat">Stullar</span>
+                        <h3 class="product-name">Scandi Yog‘och Stul</h3>
+                        <div class="product-rating">★★★★☆ <span>(32)</span></div>
+                        <div class="product-bottom">
                             <div class="price-box">
-                                <span class="current-price">$799</span>
+                                <span class="old-price">1 200 000</span>
+                                <span class="current-price">960 000 so‘m</span>
                             </div>
-                            <button class="btn-cart">+ Savatchaga</button>
+                            <a href="#contact" class="add-cart-btn">+ Savatga</a>
                         </div>
                     </div>
                 </div>
 
-                <!-- Product 3 -->
                 <div class="product-card">
-                    <span class="discount-tag">-10%</span>
-                    <div class="product-img">
-                        <img src="https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?auto=format&fit=crop&w=600&q=80" alt="iPhone">
+                    <div class="product-thumb">
+                        <img src="https://images.unsplash.com/photo-1538688525198-9b88f6f53126?auto=format&fit=crop&w=600&q=80" alt="Divan">
+                        <div class="product-actions">
+                            <button class="action-circle">♡</button>
+                            <button class="action-circle">👁</button>
+                        </div>
                     </div>
-                    <div class="product-body">
-                        <span class="product-cat">Smartfonlar</span>
-                        <h3>iPhone 17 Pro Max 512GB</h3>
-                        <div class="rating">⭐⭐⭐⭐⭐ <span>(210)</span></div>
-                        <div class="product-footer">
+                    <div class="product-info">
+                        <span class="product-cat">Divanlar</span>
+                        <h3 class="product-name">Loft Uch O‘rinli Divan</h3>
+                        <div class="product-rating">★★★★★ <span>(91)</span></div>
+                        <div class="product-bottom">
                             <div class="price-box">
-                                <span class="old-price">$1,399</span>
-                                <span class="current-price">$1,259</span>
+                                <span class="current-price">7 800 000 so‘m</span>
                             </div>
-                            <button class="btn-cart">+ Savatchaga</button>
+                            <a href="#contact" class="add-cart-btn">+ Savatga</a>
                         </div>
                     </div>
                 </div>
 
-                <!-- Product 4 -->
                 <div class="product-card">
-                    <div class="product-img">
-                        <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=600&q=80" alt="Mechanical Keyboard">
-                    </div>
-                    <div class="product-body">
-                        <span class="product-cat">Aksessuarlar</span>
-                        <h3>Keychron Q3 Pro RGB Mechanical</h3>
-                        <div class="rating">⭐⭐⭐⭐⭐ <span>(67)</span></div>
-                        <div class="product-footer">
-                            <div class="price-box">
-                                <span class="current-price">$199</span>
-                            </div>
-                            <button class="btn-cart">+ Savatchaga</button>
+                    <div class="product-badge new">Top</div>
+                    <div class="product-thumb">
+                        <img src="https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?auto=format&fit=crop&w=600&q=80" alt="Stol">
+                        <div class="product-actions">
+                            <button class="action-circle">♡</button>
+                            <button class="action-circle">👁</button>
                         </div>
                     </div>
-                </div>
-
-                <!-- Product 5 -->
-                <div class="product-card">
-                    <span class="discount-tag">-20%</span>
-                    <div class="product-img">
-                        <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=600&q=80" alt="Camera">
-                    </div>
-                    <div class="product-body">
-                        <span class="product-cat">Kameralar</span>
-                        <h3>Fujifilm X100VI Digital Camera</h3>
-                        <div class="rating">⭐⭐⭐⭐⭐ <span>(83)</span></div>
-                        <div class="product-footer">
+                    <div class="product-info">
+                        <span class="product-cat">Stollar</span>
+                        <h3 class="product-name">Eman Yog‘ochli Qahva Stoli</h3>
+                        <div class="product-rating">★★★★★ <span>(64)</span></div>
+                        <div class="product-bottom">
                             <div class="price-box">
-                                <span class="old-price">$1,599</span>
-                                <span class="current-price">$1,279</span>
+                                <span class="current-price">1 890 000 so‘m</span>
                             </div>
-                            <button class="btn-cart">+ Savatchaga</button>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Product 6 -->
-                <div class="product-card">
-                    <div class="product-img">
-                        <img src="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=600&q=80" alt="iPad Pro">
-                    </div>
-                    <div class="product-body">
-                        <span class="product-cat">Planshetlar</span>
-                        <h3>iPad Pro 13-inch M4 OLED</h3>
-                        <div class="rating">⭐⭐⭐⭐⭐ <span>(115)</span></div>
-                        <div class="product-footer">
-                            <div class="price-box">
-                                <span class="current-price">$1,199</span>
-                            </div>
-                            <button class="btn-cart">+ Savatchaga</button>
+                            <a href="#contact" class="add-cart-btn">+ Savatga</a>
                         </div>
                     </div>
                 </div>
@@ -245,86 +294,199 @@
         </div>
     </section>
 
-    <!-- PROMO BANNER -->
-    <section id="promo" class="section">
+    <!-- 3D INTERAKTIV SHOURUM (5 TA 3D JIHOZ) -->
+    <section class="showroom-3d-section section-padding" id="showroom">
         <div class="container">
-            <div class="promo-banner">
-                <div class="promo-text">
-                    <span class="promo-label">Cheklangan taklif</span>
-                    <h2>Barcha o'yin noutbuklariga 25% gacha chegirma!</h2>
-                    <p>Faqat shu hafta oxirigacha istalgan o'yin noutbukini xarid qiling va sovg'a sifatida o'yin sichqonchasini qo'lga kiriting.</p>
-                    <a href="#products" class="btn btn-white">Hoziroq foydalanish</a>
+            <div class="section-header">
+                <div>
+                    <span class="section-subtitle">Virtual Interyer Tajribasi</span>
+                    <h2 class="section-title">3D Interaktiv Shourum</h2>
                 </div>
-                <div class="promo-image">
-                    <img src="https://images.unsplash.com/photo-1603302576837-37561b2e2302?auto=format&fit=crop&w=700&q=80" alt="Gaming Laptop">
+                <p class="showroom-desc">
+                    Rakursni tanlang yoki 5 ta 3D jihoz ustiga sichqonchani olib boring — 3D chuqurlik va burilish effekti ishlaydi.
+                </p>
+            </div>
+
+            <div class="showroom-3d-controller">
+                <input type="radio" name="showroom-view" id="view-front" class="view-radio" checked>
+                <input type="radio" name="showroom-view" id="view-tilt-left" class="view-radio">
+                <input type="radio" name="showroom-view" id="view-tilt-right" class="view-radio">
+                <input type="radio" name="showroom-view" id="view-top" class="view-radio">
+
+                <div class="view-toolbar">
+                    <label for="view-front" class="view-pill">Markaziy 3D</label>
+                    <label for="view-tilt-left" class="view-pill">Chapga burish (16°)</label>
+                    <label for="view-tilt-right" class="view-pill">O‘ngga burish (-16°)</label>
+                    <label for="view-top" class="view-pill">Yuqori burchak</label>
+                </div>
+
+                <div class="showroom-stage-3d">
+                    <div class="showroom-floor-3d"></div>
+
+                    <div class="showroom-items-5">
+                        <article class="card-3d-item" tabindex="0">
+                            <div class="card-3d-inner">
+                                <div class="render-3d-box">
+                                    <img src="https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcQksMn80Ws04J5wZis2XIvnkC_ny70qjAL7tRJ996LpuYrNgWO0zW6Sx4ZJ3Vlx31eaANoNpYFINZn44bk" alt="Nordic 3D Torsher">
+                                    <span class="badge-3d">3D Render</span>
+                                </div>
+                                <div class="card-3d-meta">
+                                    <span class="num-3d">01 / 05</span>
+                                    <h3>Nordic 3D Torsher</h3>
+                                    <p class="price-3d">680 000 so‘m</p>
+                                    <a href="#contact" class="btn-3d-inspect">Buyurtma berish →</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="card-3d-item" tabindex="0">
+                            <div class="card-3d-inner">
+                                <div class="render-3d-box">
+                                    <img src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcSOGyxyOPVroOaQlVfuSp_yHZFF9oX0Mc_4dbe0xAj_QWnTakPPPE-Dnt9-LlTbizZ0U7HJMVjXbjlOQMQ" alt="Keramika Vaza 3D">
+                                    <span class="badge-3d">3D Render</span>
+                                </div>
+                                <div class="card-3d-meta">
+                                    <span class="num-3d">02 / 05</span>
+                                    <h3>Keramika Vaza 3D</h3>
+                                    <p class="price-3d">240 000 so‘m</p>
+                                    <a href="#contact" class="btn-3d-inspect">Buyurtma berish →</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="card-3d-item" tabindex="0">
+                            <div class="card-3d-inner">
+                                <div class="render-3d-box">
+                                    <img src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcR9uraTGapWrZr70-fOj4Z7nLODYJQoJP_xIZo7M5uNqW8apoGa6pie2vjw0jyw9sJt_ZgXQmgsVVjlyRs" alt="Eman Jurnal Stoli 3D">
+                                    <span class="badge-3d">3D Render</span>
+                                </div>
+                                <div class="card-3d-meta">
+                                    <span class="num-3d">03 / 05</span>
+                                    <h3>Eman Jurnal Stoli 3D</h3>
+                                    <p class="price-3d">1 150 000 so‘m</p>
+                                    <a href="#contact" class="btn-3d-inspect">Buyurtma berish →</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="card-3d-item" tabindex="0">
+                            <div class="card-3d-inner">
+                                <div class="render-3d-box">
+                                    <img src="https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcSVVua4UTt2tGKWS1otW3A2VktyxCvckKjiaz4_8xZ_c2tC172mu2KALy1PC8rMJ19BrOSNflJuYjT4Oc4" alt="Velvet Pufik 3D">
+                                    <span class="badge-3d">3D Render</span>
+                                </div>
+                                <div class="card-3d-meta">
+                                    <span class="num-3d">04 / 05</span>
+                                    <h3>Velvet Pufik 3D</h3>
+                                    <p class="price-3d">520 000 so‘m</p>
+                                    <a href="#contact" class="btn-3d-inspect">Buyurtma berish →</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="card-3d-item" tabindex="0">
+                            <div class="card-3d-inner">
+                                <div class="render-3d-box">
+                                    <img src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcSon7vR1IMrsnelaDKfB4iklaXxvJYD0wkTzpp2-uMMXP8jLot1-kWkQrAVomuPrRwf--hno1Ia_aL1ptc" alt="Minimal 3D Soat">
+                                    <span class="badge-3d">3D Render</span>
+                                </div>
+                                <div class="card-3d-meta">
+                                    <span class="num-3d">05 / 05</span>
+                                    <h3>Minimal 3D Soat</h3>
+                                    <p class="price-3d">310 000 so‘m</p>
+                                    <a href="#contact" class="btn-3d-inspect">Buyurtma berish →</a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- FEATURES SECTION -->
-    <section id="features" class="section bg-light">
+    <!-- MIJOZLAR SHARHLARI -->
+    <section class="reviews-section section-padding" id="reviews">
         <div class="container">
-            <div class="features-grid">
-                <div class="feature-box">
-                    <div class="feature-icon">🚚</div>
-                    <h3>Bepul yetkazib berish</h3>
-                    <p>O'zbekiston bo'ylab barcha buyurtmalar 24 soat ichida bepul yetkaziladi.</p>
-                </div>
-                <div class="feature-box">
-                    <div class="feature-icon">🛡️</div>
-                    <h3>1 yillik rasmiy kafolat</h3>
-                    <p>Barcha mahsulotlarimiz sertifikatlangan va rasmiy servis kafolatiga ega.</p>
-                </div>
-                <div class="feature-box">
-                    <div class="feature-icon">💳</div>
-                    <h3>Bo'lib to'lash imkoniyati</h3>
-                    <p>Boshlang'ich to'lovsiz 12 oygacha muddatli to'lov asosida xarid qiling.</p>
+            <div class="section-header">
+                <div>
+                    <span class="section-subtitle">Ishonch va sifat</span>
+                    <h2 class="section-title">Mijozlar Fikrlari</h2>
                 </div>
             </div>
+
+            <div class="reviews-grid">
+                <article class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>“Divan va jurnal stolini 3D shourumda ko‘rib buyurtma berdim. Uy interyeriga aynan mos tushdi.”</p>
+                    <div class="reviewer">
+                        <strong>Azizbek Karimov</strong>
+                        <span>Toshkent</span>
+                    </div>
+                </article>
+
+                <article class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>“Yog‘och sifati juda mustahkam, yetkazib berish va o‘rnatish xizmati tez va tartibli bo‘ldi.”</p>
+                    <div class="reviewer">
+                        <strong>Madina Rustamova</strong>
+                        <span>Samarqand</span>
+                    </div>
+                </article>
+
+                <article class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>“Ofis uchun kreslolar va yoritgichlar oldik — xodimlar ham, mehmonlar ham mamnun.”</p>
+                    <div class="reviewer">
+                        <strong>Jasur Tursunov</strong>
+                        <span>Toshkent</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ALOQA VA BUYURTMA -->
+    <section class="contact-section section-padding" id="contact">
+        <div class="container contact-grid">
+            <div class="contact-info">
+                <span class="section-subtitle">Bog‘lanish</span>
+                <h2 class="section-title">Interyer Loyihasi yoki Buyurtma</h2>
+                <p>Tanlangan mebel yoki 3D jihoz bo‘yicha savolingiz bormi? Ma’lumot qoldiring, mutaxassisimiz bog‘lanadi.</p>
+                <ul class="contact-details">
+                    <li><strong>Manzil:</strong> Toshkent sh., Amir Temur shoh ko‘chasi, 108</li>
+                    <li><strong>Telefon:</strong> +998 71 200 45 67</li>
+                    <li><strong>Ish vaqti:</strong> Du – Yak, 09:00 – 21:00</li>
+                </ul>
+            </div>
+
+            <form class="contact-form" action="#contact">
+                <div class="form-group">
+                    <label for="clientName">Ismingiz</label>
+                    <input type="text" id="clientName" placeholder="Ismingizni kiriting" required>
+                </div>
+                <div class="form-group">
+                    <label for="clientPhone">Telefon raqam</label>
+                    <input type="tel" id="clientPhone" placeholder="+998 90 123 45 67" required>
+                </div>
+                <div class="form-group">
+                    <label for="clientNote">Qaysi jihoz yoki mebel qiziqtiryapti?</label>
+                    <textarea id="clientNote" rows="4" placeholder="Masalan: Eman jurnal stoli 3D yoki Loft divan..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-lg full-width">So‘rov yuborish</button>
+            </form>
         </div>
     </section>
 
     <!-- FOOTER -->
     <footer class="footer">
-        <div class="container footer-grid">
-            <div class="footer-brand">
-                <a href="#" class="logo footer-logo">Tech<span>Nova</span>.</a>
-                <p>Zamonaviy texnologiyalar va ishonchli gadjetlar olami. Sifat va qulaylik bir joyda.</p>
-            </div>
-
-            <div class="footer-links">
-                <h4>Kompaniya</h4>
-                <ul>
-                    <li><a href="#">Biz haqimizda</a></li>
-                    <li><a href="#">Do'konlarimiz</a></li>
-                    <li><a href="#">Vakansiyalar</a></li>
-                    <li><a href="#">Bog'lanish</a></li>
-                </ul>
-            </div>
-
-            <div class="footer-links">
-                <h4>Mijozlarga</h4>
-                <ul>
-                    <li><a href="#">Yetkazib berish</a></li>
-                    <li><a href="#">Muddatli to'lov</a></li>
-                    <li><a href="#">Kafolat shartlari</a></li>
-                    <li><a href="#">Ko'p beriladigan savollar</a></li>
-                </ul>
-            </div>
-
-            <div class="footer-newsletter">
-                <h4>Yangiliklarga obuna bo'ling</h4>
-                <p>Chegirmalar va yangi mahsulotlar haqida birinchi bo'lib biling.</p>
-                <form class="newsletter-form">
-                    <input type="email" placeholder="Email manzilingiz..." required>
-                    <button type="submit" class="btn btn-primary">Yuborish</button>
-                </form>
-            </div>
-        </div>
-
         <div class="container footer-bottom">
-            <p>&copy; 2026 TechNova. Barcha huquqlar himoyalangan.</p>
+            <p>© 2026 FurniLux. Barcha huquqlar himoyalangan.</p>
+            <div class="footer-links">
+                <a href="#home">Bosh sahifa</a>
+                <a href="#catalog">Katalog</a>
+                <a href="#showroom">3D Shourum</a>
+                <a href="#contact">Aloqa</a>
+            </div>
         </div>
     </footer>
 
